@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Геометрическая стрелка: битва с мемами</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="ui">
+    <div id="score">0</div>
+    <div id="menu">
+      <h1>ГЕОМЕТРИ СТРЕЛКА</h1>
+      <p>Бой с мемами</p>
+      <div id="levels">
+        <button class="lvl" data-lvl="0">67 <span>легко</span></button>
+        <button class="lvl" data-lvl="1">ДОГГИ <span>средне</span></button>
+        <button class="lvl" data-lvl="2">ТРОЛЛФЕЙС <span>сложно</span></button>
+      </div>
+      <p class="hint">Тап / клик — вверх<br>Отпустил — вниз</p>
+    </div>
+    <div id="gameover" class="hidden">
+      <h2>ФИАСКО!</h2>
+      <p>Уровень: <span id="finalLevel">—</span></p>
+      <p>Счёт: <span id="finalScore">0</span></p>
+      <p>Рекорд: <span id="bestScore">0</span></p>
+      <button id="restartBtn">ЕЩЁ РАЗ</button>
+      <button id="menuBtn" class="secondary">В МЕНЮ</button>
+    </div>
+  </div>
+  <script src="sdk.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
