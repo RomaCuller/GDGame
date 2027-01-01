@@ -15,7 +15,17 @@ html, body {
   position: absolute;
   top: 0; left: 0;
 }
-#ui {
+#ui {#ui {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  z-index: 10;   /* <-- добавь */
+}
   position: absolute;
   inset: 0;
   pointer-events: none;
